@@ -1,0 +1,174 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.todo-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 18px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.todo-form input:focus {
+  border-color: #444;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.todo-form button {
+  padding: 15px 30px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.todo-form button:hover {
+  background: #000;
+}
+
+.todo-list {
+  margin-top: 20px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 16px;
+
+  padding: 18px 20px;
+  margin-bottom: 15px;
+
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.todo-item span {
+  font-size: 20px;
+  color: #222;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #f2f2f2;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon-btn:hover {
+  background: #e2e2e2;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.modal-box h2 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.modal-box p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.yes,
+.no {
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 12px 25px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.yes {
+  background: #28a745;
+}
+
+.no {
+  background: #dc3545;
+}
+
+.yes:hover {
+  background: #218838;
+}
+
+.no:hover {
+  background: #c82333;
+}
