@@ -24,14 +24,14 @@ function App() {
     setText("");
   };
 
-  // Enter düyməsi
+ 
   const handleKeyDown = (e) => {
     if (e.key === "Enter") {
       addTodo();
     }
   };
 
-  // Todo tamamlandı
+ 
   const completeTodo = (id) => {
     setTodos(
       todos.map((todo) =>
@@ -42,18 +42,18 @@ function App() {
     );
   };
 
-  // Silmə pəncərəsini aç
+  
   const askDelete = (todo) => {
     setDeleteTodo(todo);
   };
 
-  // Todo sil
+  
   const deleteItem = () => {
     setTodos(todos.filter((todo) => todo.id !== deleteTodo.id));
     setDeleteTodo(null);
   };
 
-  // Silməyi ləğv et
+  
   const cancelDelete = () => {
     setDeleteTodo(null);
   };
